@@ -74,7 +74,7 @@ export const profile = {
   experience : [
     {
       company : "VaultSphereAI Technologies",
-      role : "Web Developer Intern",
+      role : "Software Developer Intern",
       description : "Worked on real-world application development and feature implementation in a production environment.",
       year : "2023 — 2024",
     },
